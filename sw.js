@@ -1,6 +1,6 @@
 // オフラインでも開けるようにアプリ本体をキャッシュする。
 // 更新を配るときは VERSION を上げる。
-const VERSION = "fsv-v5";
+const VERSION = "fsv-v6";
 const ASSETS = [
   "./",
   "./index.html",
